@@ -1,0 +1,43 @@
+name: NotiMiband10
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+
+targets:
+  NotiMiband10:
+    type: application
+    platform: iOS
+    sources:
+      - path: NotiMiband10
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.notimiband10
+        PRODUCT_NAME: NotiMiband10
+        INFOPLIST_FILE: NotiMiband10/Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Manual
+        ENABLE_BITCODE: NO
+        SUPPORTS_MACCATALYST: NO
+
+schemes:
+  NotiMiband10:
+    build:
+      targets:
+        NotiMiband10: all
+    run:
+      config: Debug
+    archive:
+      config: Release

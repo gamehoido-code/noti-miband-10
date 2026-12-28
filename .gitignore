@@ -1,0 +1,14 @@
+# Xcode generated files
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+build/
+Payload/
+*.ipa
+
+# macOS
+.DS_Store
+
+# User-specific
+*.xcuserdata
+*.xcuserstate
